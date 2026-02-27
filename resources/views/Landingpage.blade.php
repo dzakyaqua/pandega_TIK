@@ -5,8 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Document</title>
+
+    @vite(['resources/css/landing.css', 'resources/js/landing.js'])
 </head>
 <body>
-    <h1>Selamat Datang di Landing Page Kelas Junior</h1>
+    <x-landing.navbar/>
+    <h1>test</h1>
 </body>
 </html>

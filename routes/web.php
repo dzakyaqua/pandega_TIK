@@ -3,13 +3,13 @@
 use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
 
+// Route::get('/', function () {
+//     return view('welcome');
+// });
+
+
 Route::get('/', function () {
-    return view('welcome');
-});
-
-
-Route::get('/LandingPage', function () {
-    return view('LandingPage');
+    return view('Landingpage');
 });
 
 Route::get('/dashboard', function () {
