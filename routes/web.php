@@ -12,6 +12,10 @@ Route::get('/', function () {
     return view('Landingpage');
 });
 
+Route::get('/Kelas/formInput', function () {
+    return view('formInput');
+});
+
 Route::get('/dashboard', function () {
     return view('dashboard');
 })->middleware(['auth', 'verified'])->name('dashboard');

@@ -10,6 +10,6 @@
 </head>
 <body>
     <x-landing.navbar/>
-    <h1>test</h1>
+    <x-landing.card/>
 </body>
 </html>
